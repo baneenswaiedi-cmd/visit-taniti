@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lodging</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="lodging.html" class="active">Lodging</a>
+            <a href="transportation.html">Transportation</a>
+            <a href="entertainment.html">Entertainment</a>
+            <a href="dining.html">Dining</a>
+            <a href="faqs.html">FAQs</a>
+        </nav>
+        <h1>Lodging</h1>
+    </header>
+    <main>
+        <h2>Find Your Perfect Stay</h2>
+        <p class="intro">Taniti has a wide variety of lodging that ranges from an inexpensive hostel to one large, four-star resort.
+            There are many small, family-owned hotels and a growing number of bed and breakfasts. All types of lodging
+            are strictly regulated and regularly inspected by the Tanitian government.</p>
+        <section class="all-cards">
+            <div class="card">
+                <img src="images/resort.jpg" alt="Luxurious tropical pool resort">
+                <h3>Four-Star Resort</h3>
+                <p>Treat yourself to Taniti's luxurious getaway at the large four-star resort</p>
+                <h4>Features</h4>
+                <ul>
+                    <li>Four-star rating</li>
+                    <Li>Large resort</Li>
+                    <li>Spa & hot tubs</li>
+                </ul>
+                <button type="button" onclick="openForm()">Booking Options</button>
+            </div>
+            <div class="card">
+                <img src="images/familyhotels.jpg" alt="A small inn">
+                <h3>Family-Owned Hotels</h3>
+                <p>Explore local hospitality at one of Taniti's family-owned hotels</p>
+                <h4>Features</h4>
+                <ul>
+                    <li>Smaller properties</li>
+                    <Li>Multiple hotel options</Li>
+                    <li>Affordable</li>
+                </ul>
+
+                <button type="button" onclick="openForm()">Booking Options</button>
+            </div>
+            <div class="card">
+                <img src="images/bed&breakfast.jpg" alt="A wooden small building">
+                <h3>Bed & Breakfasts</h3>
+                <p>Enjoy a cozy stay at one of Taniti's bed and breakfasts. Start your morning with breakfast before
+                    heading out to explore the island</p>
+                <h4>Features</h4>
+                <ul>
+                    <li>Homelike setting</li>
+                    <Li>Breakfast included</Li>
+                    <li>Personal experience</li>
+                </ul>
+                <button type="button" onclick="openForm()">Booking Options</button>
+            </div>
+            <div class="card">
+                <img src="images/hostel.jpg" alt="Wooden huts">
+                <h3>Hostel</h3>
+                <p>Want to save money without missing out on adventure? Taniti's low-cost hostel has you covered with an
+                    affordable, relaxed stay for travelers who love to explore</p>
+                <h4>Features</h4>
+                <ul>
+                    <li>Suitable for students</li>
+                    <Li>Budget-friendly lodging</Li>
+                </ul>
+                <button type="button" onclick="openForm()">Booking Options</button>
+            </div>
+        </section>
+        <!-- Booking option button -->
+        <div id="booking">
+            <h2>Booking Request</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name">
+                <label for="email">Email:</label>
+                <input type="email" id="email">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone">
+                <button type="button">Submit</button>
+            </form>
+            <button onclick="closeForm()">Close</button>
+            <script>
+                function openForm() {
+                    document.getElementById("booking").style.display = 'block';
+                }
+                function closeForm() {
+                    document.getElementById("booking").style.display = 'none';
+                }
+            </script>
+        </div>
+
+    </main>
+    <footer>
+        <h2>Have any questions?</h2>
+        <a href="faqs.html">Visit our FAQs page</a>
+    </footer>
+</body>
+
+</html>
